@@ -1,0 +1,10 @@
+# Python environment and bytecode
+.venv/
+__pycache__/
+*.py[cod]
+
+# Private local settings and credentials
+.env
+credentials/
+
+*.db
